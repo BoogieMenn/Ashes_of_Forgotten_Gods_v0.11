@@ -1,0 +1,780 @@
+fileFormatVersion: 2
+guid: 97e93dce97c69da4fa1d4644561d109c
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 3815662760311847044
+    second: Knight-climb_0
+  - first:
+      213: -2076049098507222090
+    second: Knight-climb_1
+  - first:
+      213: 619295703499785172
+    second: Knight-climb_2
+  - first:
+      213: -6003247523911376763
+    second: Knight-climb_3
+  - first:
+      213: -3085058932375383585
+    second: Knight-climb_4
+  - first:
+      213: -3327726079692773159
+    second: Knight-climb_5
+  - first:
+      213: 1345941443593270260
+    second: Knight-climb_6
+  - first:
+      213: 7651484434898141820
+    second: Knight-climb_7
+  - first:
+      213: 3803970522513146512
+    second: Knight-climb_8
+  - first:
+      213: -2483567012807712754
+    second: Knight-climb_9
+  - first:
+      213: -2234343970230474598
+    second: Knight-climb_10
+  - first:
+      213: -5985224179281857218
+    second: Knight-climb_11
+  - first:
+      213: 5551297726090338420
+    second: Knight-climb_12
+  - first:
+      213: -3788644317192936746
+    second: Knight-climb_13
+  - first:
+      213: 6714660649144451741
+    second: Knight-climb_14
+  - first:
+      213: 7290433650526406995
+    second: Knight-climb_15
+  - first:
+      213: 4503887133068735975
+    second: Knight-climb_16
+  - first:
+      213: -6330354780143383135
+    second: Knight-climb_17
+  - first:
+      213: -6734091889191308208
+    second: Knight-climb_18
+  - first:
+      213: -5177523340254715592
+    second: Knight-climb_19
+  - first:
+      213: -3671523696523878282
+    second: Knight-climb_20
+  - first:
+      213: 7884904888462032079
+    second: Knight-climb_21
+  - first:
+      213: 1327386377972692729
+    second: Knight-climb_22
+  - first:
+      213: 3806989025768103837
+    second: Knight-climb_23
+  - first:
+      213: -1806948878775504310
+    second: Knight-climb_24
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Knight-climb_0
+      rect:
+        serializedVersion: 2
+        x: 72
+        y: 1073
+        width: 96
+        height: 188
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 488f2137015f3f430800000000000000
+      internalID: 3815662760311847044
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Knight-climb_1
+      rect:
+        serializedVersion: 2
+        x: 327
+        y: 1078
+        width: 97
+        height: 191
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6b3053328546033e0800000000000000
+      internalID: -2076049098507222090
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Knight-climb_2
+      rect:
+        serializedVersion: 2
+        x: 576
+        y: 1070
+        width: 108
+        height: 198
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4d3c702492e289800800000000000000
+      internalID: 619295703499785172
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Knight-climb_3
+      rect:
+        serializedVersion: 2
+        x: 826
+        y: 1066
+        width: 114
+        height: 193
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 580e48efe2e20bca0800000000000000
+      internalID: -6003247523911376763
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Knight-climb_4
+      rect:
+        serializedVersion: 2
+        x: 1078
+        y: 1063
+        width: 118
+        height: 189
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fd19e901f3baf25d0800000000000000
+      internalID: -3085058932375383585
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Knight-climb_5
+      rect:
+        serializedVersion: 2
+        x: 51
+        y: 803
+        width: 121
+        height: 185
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9d8eb16f2ca81d1d0800000000000000
+      internalID: -3327726079692773159
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Knight-climb_6
+      rect:
+        serializedVersion: 2
+        x: 313
+        y: 801
+        width: 115
+        height: 178
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4f37ad1ac9ebda210800000000000000
+      internalID: 1345941443593270260
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Knight-climb_7
+      rect:
+        serializedVersion: 2
+        x: 578
+        y: 804
+        width: 106
+        height: 196
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c72c882ed888f2a60800000000000000
+      internalID: 7651484434898141820
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Knight-climb_8
+      rect:
+        serializedVersion: 2
+        x: 843
+        y: 818
+        width: 96
+        height: 197
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0920472390b6ac430800000000000000
+      internalID: 3803970522513146512
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Knight-climb_9
+      rect:
+        serializedVersion: 2
+        x: 1105
+        y: 815
+        width: 91
+        height: 194
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e00e7b9d5f8988dd0800000000000000
+      internalID: -2483567012807712754
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Knight-climb_10
+      rect:
+        serializedVersion: 2
+        x: 78
+        y: 555
+        width: 93
+        height: 190
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a9860644ff30ef0e0800000000000000
+      internalID: -2234343970230474598
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Knight-climb_11
+      rect:
+        serializedVersion: 2
+        x: 331
+        y: 552
+        width: 96
+        height: 186
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e3573dce15630fca0800000000000000
+      internalID: -5985224179281857218
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Knight-climb_12
+      rect:
+        serializedVersion: 2
+        x: 585
+        y: 545
+        width: 97
+        height: 181
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4706c0eaedb2a0d40800000000000000
+      internalID: 5551297726090338420
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Knight-climb_13
+      rect:
+        serializedVersion: 2
+        x: 841
+        y: 548
+        width: 96
+        height: 175
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6d2a96d01180c6bc0800000000000000
+      internalID: -3788644317192936746
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Knight-climb_14
+      rect:
+        serializedVersion: 2
+        x: 1095
+        y: 561
+        width: 97
+        height: 175
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d928c8bd8444f2d50800000000000000
+      internalID: 6714660649144451741
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Knight-climb_15
+      rect:
+        serializedVersion: 2
+        x: 67
+        y: 306
+        width: 102
+        height: 195
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3594e2e57c2dc2560800000000000000
+      internalID: 7290433650526406995
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Knight-climb_16
+      rect:
+        serializedVersion: 2
+        x: 316
+        y: 299
+        width: 112
+        height: 197
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7e5b3032c75018e30800000000000000
+      internalID: 4503887133068735975
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Knight-climb_17
+      rect:
+        serializedVersion: 2
+        x: 568
+        y: 295
+        width: 116
+        height: 193
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1ad8b5bfddf0628a0800000000000000
+      internalID: -6330354780143383135
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Knight-climb_18
+      rect:
+        serializedVersion: 2
+        x: 821
+        y: 291
+        width: 119
+        height: 189
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 054b9e30b13bb82a0800000000000000
+      internalID: -6734091889191308208
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Knight-climb_19
+      rect:
+        serializedVersion: 2
+        x: 1079
+        y: 289
+        width: 117
+        height: 178
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 831e2d724fdb528b0800000000000000
+      internalID: -5177523340254715592
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Knight-climb_20
+      rect:
+        serializedVersion: 2
+        x: 65
+        y: 37
+        width: 107
+        height: 186
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 670e34c86a02c0dc0800000000000000
+      internalID: -3671523696523878282
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Knight-climb_21
+      rect:
+        serializedVersion: 2
+        x: 331
+        y: 52
+        width: 97
+        height: 193
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fcc3584583fcc6d60800000000000000
+      internalID: 7884904888462032079
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Knight-climb_22
+      rect:
+        serializedVersion: 2
+        x: 595
+        y: 49
+        width: 89
+        height: 198
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9f631c2c0e2db6210800000000000000
+      internalID: 1327386377972692729
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Knight-climb_23
+      rect:
+        serializedVersion: 2
+        x: 851
+        y: 42
+        width: 89
+        height: 193
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d9fd7b0495425d430800000000000000
+      internalID: 3806989025768103837
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Knight-climb_24
+      rect:
+        serializedVersion: 2
+        x: 1104
+        y: 37
+        width: 91
+        height: 189
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a42bb41819d6ce6e0800000000000000
+      internalID: -1806948878775504310
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Knight-climb_0: 3815662760311847044
+      Knight-climb_1: -2076049098507222090
+      Knight-climb_10: -2234343970230474598
+      Knight-climb_11: -5985224179281857218
+      Knight-climb_12: 5551297726090338420
+      Knight-climb_13: -3788644317192936746
+      Knight-climb_14: 6714660649144451741
+      Knight-climb_15: 7290433650526406995
+      Knight-climb_16: 4503887133068735975
+      Knight-climb_17: -6330354780143383135
+      Knight-climb_18: -6734091889191308208
+      Knight-climb_19: -5177523340254715592
+      Knight-climb_2: 619295703499785172
+      Knight-climb_20: -3671523696523878282
+      Knight-climb_21: 7884904888462032079
+      Knight-climb_22: 1327386377972692729
+      Knight-climb_23: 3806989025768103837
+      Knight-climb_24: -1806948878775504310
+      Knight-climb_3: -6003247523911376763
+      Knight-climb_4: -3085058932375383585
+      Knight-climb_5: -3327726079692773159
+      Knight-climb_6: 1345941443593270260
+      Knight-climb_7: 7651484434898141820
+      Knight-climb_8: 3803970522513146512
+      Knight-climb_9: -2483567012807712754
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
